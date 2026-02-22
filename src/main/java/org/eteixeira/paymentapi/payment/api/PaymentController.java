@@ -1,8 +1,9 @@
-package org.eteixeira.paymentapi.payment;
+package org.eteixeira.paymentapi.payment.api;
 
 import jakarta.validation.Valid;
-import org.eteixeira.paymentapi.payment.dto.CreatePaymentRequest;
-import org.eteixeira.paymentapi.payment.dto.PaymentResponse;
+import org.eteixeira.paymentapi.payment.application.PaymentService;
+import org.eteixeira.paymentapi.payment.api.dto.CreatePaymentRequest;
+import org.eteixeira.paymentapi.payment.api.dto.PaymentResponse;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.UUID;

@@ -1,4 +1,4 @@
-package org.eteixeira.paymentapi.payment;
+package org.eteixeira.paymentapi.payment.domain;
 
 import jakarta.persistence.*;
 

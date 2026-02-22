@@ -1,4 +1,4 @@
-package org.eteixeira.paymentapi.payment.dto;
+package org.eteixeira.paymentapi.payment.api.dto;
 
 import java.time.Instant;
 import java.util.UUID;

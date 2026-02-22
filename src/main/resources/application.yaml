@@ -9,8 +9,13 @@ spring:
 
   jpa:
     hibernate.ddl-auto: update
-    show-sql: true
 
 card:
   enc:
-    key-b64: fDL+DltlWCwMS+hJ0oWzENVBZqVFh5PsQTfRoRu+VNg= # temp value used for development
+    key-b64: fDL+DltlWCwMS+hJ0oWzENVBZqVFh5PsQTfRoRu+VNg=
+
+webhook:
+  worker:
+    fixedDelayMs: 2000
+    batchSize: 50
+    maxAttempts: 10

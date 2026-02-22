@@ -1,6 +1,8 @@
-package org.eteixeira.paymentapi.payment.dto;
+package org.eteixeira.paymentapi.payment.application;
 
-import org.eteixeira.paymentapi.payment.Payment;
+import org.eteixeira.paymentapi.payment.api.dto.CreatePaymentRequest;
+import org.eteixeira.paymentapi.payment.api.dto.PaymentResponse;
+import org.eteixeira.paymentapi.payment.domain.Payment;
 import org.springframework.stereotype.Component;
 
 @Component
