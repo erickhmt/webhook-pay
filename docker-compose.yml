@@ -20,22 +20,22 @@ services:
     networks:
       - paymentsapp
 
-#  api:
-#    container_name: paymentapp-api
-#    build:
-#      context: .
-#      dockerfile: Dockerfile
-#    depends_on:
-#      postgres:
-#        condition: service_healthy
-#    environment:
-#      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/payment_db
-#      SPRING_DATASOURCE_USERNAME: postgres
-#      SPRING_DATASOURCE_PASSWORD: root
-#    ports:
-#      - "8080:8080"
-#    networks:
-#      - paymentsapp
+  api:
+    container_name: paymentapp-api
+    build:
+      context: .
+      dockerfile: Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/payment_db
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: root
+    ports:
+      - "8080:8080"
+    networks:
+      - paymentsapp
 
 volumes:
   pgdata:
